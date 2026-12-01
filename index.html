@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recipe Comparison Engine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --a:#E4572E; --b:#2E86AB; --ink:#1f2933; --muted:#6b7785;
+          --line:#e1e5ea; --bg:#f6f7f9; --card:#fff; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, "Segoe UI", sans-serif;
+         color:var(--ink); background:var(--bg); }
+  header { padding:20px 24px; background:#fff; border-bottom:1px solid var(--line); }
+  h1 { margin:0; font-size:1.4rem; }
+  header p { margin:4px 0 0; color:var(--muted); }
+  main { display:grid; grid-template-columns: 340px 1fr; gap:20px;
+         padding:20px 24px; max-width:1200px; margin:0 auto; }
+  @media (max-width: 800px) { main { grid-template-columns: 1fr; } }
+  .panel { background:var(--card); border:1px solid var(--line);
+           border-radius:10px; padding:16px; }
+  .picker { position:sticky; top:12px; align-self:start; }
+  .controls { display:flex; gap:8px; margin-bottom:10px; }
+  input[type=search], select { padding:8px; border:1px solid var(--line);
+           border-radius:6px; font:inherit; min-width:0; }
+  input[type=search] { flex:1; }
+  #list { max-height:50vh; overflow:auto; border:1px solid var(--line);
+          border-radius:6px; padding:4px 10px; }
+  #list h3 { margin:12px 0 4px; font-size:.8rem; text-transform:uppercase;
+             letter-spacing:.05em; color:var(--muted); }
+  .item { display:flex; gap:8px; align-items:center; padding:3px 0; cursor:pointer; }
+  .row { display:flex; justify-content:space-between; align-items:center;
+         margin-top:10px; gap:8px; }
+  button { font:inherit; padding:9px 14px; border-radius:6px; border:0;
+           background:var(--ink); color:#fff; cursor:pointer; }
+  button:disabled { opacity:.4; cursor:not-allowed; }
+  button.link { background:none; color:var(--muted); padding:0;
+                text-decoration:underline; }
+  .muted { color:var(--muted); }
+  .error { background:#fdecea; color:#9b1c1c; padding:12px; border-radius:8px; }
+  .banner { background:#fff6e0; padding:10px 12px; border-radius:8px; margin-bottom:14px; }
+  .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+           gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line);
+          border-top:5px solid var(--a); border-radius:10px; overflow:hidden; }
+  .card img { width:100%; height:190px; object-fit:cover; display:block; }
+  .card .body { padding:14px; }
+  .card h2 { margin:0 0 8px; font-size:1.1rem; }
+  .stats { display:grid; grid-template-columns: repeat(2, 1fr); gap:6px;
+           font-size:.9rem; margin:10px 0; }
+  .stats b { display:block; font-size:1.05rem; }
+  .cost { background:var(--bg); border-radius:8px; padding:10px; font-size:.95rem; }
+  details.steps { margin-top:12px; border-top:1px solid var(--line); padding-top:10px; }
+  details.steps summary { cursor:pointer; font-weight:600; }
+  details.steps ol { padding-left:20px; margin:10px 0 0; line-height:1.5; }
+  .section { margin-top:20px; }
+  .section h2 { font-size:1.1rem; margin:0 0 10px; }
+  #chart img { width:100%; max-width:800px; display:block; border-radius:8px;
+               border:1px solid var(--line); background:#fff; }
+  .bar { display:flex; height:26px; border-radius:6px; overflow:hidden; margin:6px 0 14px; }
+  .bar span { color:#fff; font-size:.75rem; display:flex; align-items:center;
+              justify-content:center; white-space:nowrap; }
+  .legend { display:flex; gap:14px; font-size:.85rem; color:var(--muted); margin-bottom:10px; }
+  .dot { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:6px; }
+/* ---- polish pass ---- */
+body { font-family: "Inter", system-ui, "Segoe UI", sans-serif; }
+
+header { background: linear-gradient(135deg, var(--a), var(--b)); border: 0;
+         padding: 30px 24px; color: #fff; }
+h1 { font-size: 1.9rem; letter-spacing: -.02em; }
+header p { color: rgba(255,255,255,.88); }
+
+.panel, .card { box-shadow: 0 1px 3px rgba(16,24,40,.06), 0 4px 12px rgba(16,24,40,.04); }
+.card { transition: transform .15s, box-shadow .15s; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(16,24,40,.12); }
+
+button { background: var(--a); font-weight: 600;
+         transition: filter .15s, transform .1s; }
+button:hover:not(:disabled) { filter: brightness(1.08); }
+button:active:not(:disabled) { transform: scale(.98); }
+button.link { background: none; color: var(--muted); font-weight: 400; }
+button.link:hover { filter: none; color: var(--ink); }
+#go { width: 100%; padding: 12px; }
+
+.item:hover { background: var(--bg); border-radius: 4px; }
+input[type=search]:focus, select:focus { outline: 2px solid var(--b); outline-offset: 1px; }
+.loading, .empty { text-align: center; padding: 48px 16px; }
+.spinner { width: 38px; height: 38px; margin: 0 auto 14px;
+           border: 4px solid var(--line); border-top-color: var(--a);
+           border-radius: 50%; animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.empty .icon { font-size: 2.6rem; margin-bottom: 6px; }
+.empty h2 { margin: 0 0 6px; font-size: 1.2rem; }
+
+/* ---- step 3: category tags ---- */
+.tagbar { max-width:1200px; margin:0 auto; padding:18px 24px 0; }
+.tags { display:flex; flex-wrap:nowrap; gap:8px; overflow-x:auto; padding-bottom:6px; }
+.tag { flex:0 0 auto; }
+.tag { display:inline-flex; align-items:center; gap:6px; padding:5px 12px;
+       border-radius:999px; border:1px solid var(--line); background:#fff;
+       color:var(--ink); font-size:.82rem; font-weight:600; }
+.tag:hover:not(:disabled) { filter:none; background:var(--bg); }
+.tag.active, .tag.active:hover:not(:disabled) { background:var(--a); border-color:var(--a); color:#fff; }
+.tag .n { background:var(--b); color:#fff; border-radius:999px; font-size:.7rem;
+          min-width:18px; padding:1px 6px; text-align:center; }
+.tag.active .n { background:#fff; color:var(--a); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Recipe Comparison Engine</h1>
+  <p>Tick the ingredients you have. Get the two best recipe matches, side by side.</p>
+</header>
+
+<nav class="tagbar" aria-label="Food groups">
+  <div id="tags" class="tags"></div>
+</nav>
+
+<main>
+  <section class="panel picker">
+    <div class="controls">
+      <input type="search" id="search" placeholder="Search foods…">
+    </div>
+    <div id="list"><p class="muted">Loading foods…</p></div>
+    <div class="row">
+      <span id="count" class="muted">0 selected</span>
+      <button class="link" id="clear" type="button">Clear</button>
+    </div>
+    <div class="row">
+      <button id="go" type="button" disabled>Find recipes</button>
+    </div>
+  </section>
+
+  <section id="results">
+    <div class="panel empty">
+      <div class="icon">🥕</div>
+      <h2>Ready when you are</h2>
+      <p class="muted">Pick a few ingredients on the left, then press <b>Find recipes</b>.</p>
+    </div>
+  </section>
+</main>
+
+<script>
+const RECIPE_COLORS = ["#E4572E", "#2E86AB"];     // match the R chart bars
+const MAX = 15;
+
+let allFoods = [];
+const selected = new Set();
+let groups = [];
+let activeGroup = "";
+
+const $ = (id) => document.getElementById(id);
+const list = $("list"), results = $("results"), goBtn = $("go");
+
+// small safe DOM builder: text is always inserted as text, never as HTML
+function el(tag, attrs = {}, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") n.className = v;
+    else if (k === "text") n.textContent = v;
+    else n.setAttribute(k, v);
+  }
+  kids.flat().forEach((c) => n.append(c));
+  return n;
+}
+const money = (x) => "$" + Number(x).toFixed(2);
+
+/* ---------- ingredient list ---------- */
+async function loadFoods() {
+  try {
+    const res = await fetch("/api/ingredients");
+    if (!res.ok) throw new Error("Could not load foods.");
+    allFoods = await res.json();
+    const ORDER = ["Dairy", "Fruit", "Grain", "Legume", "Nut", "Protein", "Vegetable"];
+    const found = new Set(allFoods.map((f) => f.main_group));
+    // fixed order first, then any group not in the list so no food is hidden
+    groups = [...ORDER.filter((g) => found.has(g)), ...[...found].filter((g) => !ORDER.includes(g)).sort()];
+    renderTags();
+    renderList();
+  } catch (e) {
+    list.replaceChildren(el("div", { class: "error", text: e.message }));
+  }
+}
+
+function renderList() {
+  const q = $("search").value.trim().toLowerCase();
+  const g = activeGroup;
+  const rows = allFoods.filter(
+    (f) => (!g || f.main_group === g) && f.food_name.toLowerCase().includes(q));
+  list.replaceChildren();
+  if (!rows.length) {
+    list.append(el("p", { class: "muted", text: "No foods match." }));
+    return;
+  }
+  let current = null, box = null;
+  for (const f of rows) {
+    if (f.main_group !== current) {
+      current = f.main_group;
+      list.append(el("h3", { text: current }));
+      box = el("div");
+      list.append(box);
+    }
+    const cb = el("input", { type: "checkbox" });
+    cb.checked = selected.has(f.food_id);
+    cb.addEventListener("change", () => toggle(f.food_id, cb));
+    box.append(el("label", { class: "item" }, cb, f.food_name));
+  }
+}
+
+function renderTags() {
+  const tags = $("tags");
+  tags.replaceChildren();
+  ["", ...groups].forEach((g) => {
+    const n = g ? allFoods.filter((f) => f.main_group === g && selected.has(f.food_id)).length : 0;
+    const btn = el("button", { type: "button", class: "tag" + (g === activeGroup ? " active" : "") },
+      g || "All");
+    if (n) btn.append(el("span", { class: "n", text: String(n) }));
+    btn.addEventListener("click", () => { activeGroup = g; renderTags(); renderList(); });
+    tags.append(btn);
+  });
+}
+
+function toggle(id, cb) {
+  if (cb.checked) {
+    if (selected.size >= MAX) {
+      cb.checked = false;
+      $("count").textContent = `Maximum of ${MAX} ingredients`;
+      return;
+    }
+    selected.add(id);
+  } else {
+    selected.delete(id);
+  }
+  updateCount();
+}
+
+function updateCount() {
+  $("count").textContent = `${selected.size} selected (max ${MAX})`;
+  goBtn.disabled = selected.size === 0;
+  renderTags();
+}
+
+$("search").addEventListener("input", renderList);
+$("clear").addEventListener("click", () => { selected.clear(); updateCount(); renderList(); });
+
+/* ---------- matching ---------- */
+async function findRecipes() {
+  goBtn.disabled = true;
+  results.replaceChildren(el("div", { class: "panel loading" },
+    el("div", { class: "spinner" }),
+    el("p", { class: "muted",
+      text: "Finding recipes and drawing the chart… this can take a few seconds." })));
+  try {
+    const res = await fetch("/api/match", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ food_ids: [...selected] }),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || "Something went wrong.");
+    showResults(data);
+  } catch (e) {
+    results.replaceChildren(el("div", { class: "error", text: e.message }));
+  } finally {
+    updateCount();
+  }
+}
+goBtn.addEventListener("click", findRecipes);
+
+/* ---------- results ---------- */
+function showResults(data) {
+  results.replaceChildren();
+
+  if (data.mode === "demo") {
+    results.append(el("div", { class: "banner",
+      text: "Demo mode: these are built-in sample recipes. Add SPOONACULAR_API_KEY to .env for real ones." }));
+  }
+
+  const cards = el("div", { class: "cards" });
+  data.recipes.forEach((r, i) => cards.append(recipeCard(r, i)));
+  results.append(cards);
+
+  // R chart
+  const chartBox = el("div", { class: "section panel", id: "chart" },
+    el("h2", { text: "Macro comparison" }));
+  const img = el("img", { alt: "Side-by-side macro comparison donut chart",
+                          src: "data:image/png;base64," + data.chart.image });
+  chartBox.append(img);
+  if (data.chart.note) chartBox.append(el("p", { class: "muted", text: data.chart.note }));
+  results.append(chartBox);
+}
+
+function recipeCard(r, i) {
+  const card = el("article", { class: "card" });
+  card.style.borderTopColor = RECIPE_COLORS[i];
+
+  if (r.image && r.image.startsWith("https://")) {
+    const img = el("img", { src: r.image, alt: r.title });
+    img.addEventListener("error", () => img.remove());
+    card.append(img);
+  }
+
+  const body = el("div", { class: "body" }, el("h2", { text: r.title }));
+  body.append(el("div", { class: "stats" },
+    stat("Cooking time", r.minutes ? r.minutes + " min" : "n/a"),
+    stat("Calories", r.calories + " kcal"),
+    stat("Protein", r.protein_g + " g"),
+    stat("Ingredient match", Math.round(r.coverage * 100) + "%")));
+  body.append(el("div", { class: "cost" },
+    el("b", { text: money(r.cost_per_serving) }), " per serving · ",
+    el("b", { text: money(r.cost_total) }), ` total (${r.servings} servings)`));
+
+  // accordion: closed until clicked
+  const steps = el("details", { class: "steps" },
+    el("summary", { text: `Show cooking steps (${r.steps.length})` }));
+  if (r.steps.length) {
+    steps.append(el("ol", {}, r.steps.map((s) => el("li", { text: s }))));
+  } else {
+    steps.append(el("p", { class: "muted", text: "No step-by-step instructions available." }));
+  }
+  body.append(steps);
+  body.append(el("p", { class: "muted", style: "font-size:.8rem",
+    text: "Costs are Spoonacular's per-serving estimates, not live store prices." }));
+
+  card.append(body);
+  return card;
+}
+function stat(label, value) {
+  return el("div", {}, el("span", { class: "muted", text: label }), el("b", { text: value }));
+}
+
+loadFoods();
+updateCount();
+</script>
+</body>
+</html>
