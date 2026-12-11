@@ -1,0 +1,6 @@
+.env
+*.pyc
+__pycache__/
+chart_input.csv
+chart_shares.csv
+macro_chart.png
