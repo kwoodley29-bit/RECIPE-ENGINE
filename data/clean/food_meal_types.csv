@@ -1,0 +1,597 @@
+food_item,meal_type
+Scrambled Eggs (2 large),Breakfast
+Whole Wheat Toast (1 slice),Breakfast
+Coffee (black),Breakfast
+Banana,Breakfast
+Grilled Chicken Salad,Lunch
+Apple,Snack
+Salmon (4oz grilled),Dinner
+Quinoa (1 cup cooked),Dinner
+Steamed Broccoli (1 cup),Dinner
+Greek Yogurt (plain 1 cup),Snack
+Oatmeal (1 cup cooked),Breakfast
+Blueberries (1/2 cup),Breakfast
+Almonds (1 oz),Snack
+Turkey Sandwich (on wheat),Lunch
+Carrot Sticks (1 cup),Snack
+Spaghetti Bolognese,Dinner
+Side Salad (light dressing),Dinner
+Protein Shake (Whey),Snack
+Cereal (Frosted Flakes 1 cup),Breakfast
+"Milk (2%, 1 cup)",Breakfast
+Lentil Soup (1 can),Lunch
+White Rice (1 cup cooked),Dinner
+Tofu Stir-fry,Dinner
+Orange,Snack
+Bagel (plain),Breakfast
+Cream Cheese (2 tbsp),Breakfast
+Tuna Salad (1/2 cup),Lunch
+Crackers (5 whole wheat),Lunch
+Beef Steak (6oz sirloin),Dinner
+Baked Potato (medium),Dinner
+Ice Cream (1/2 cup vanilla),Snack
+Pizza (1 slice pepperoni),Dinner
+Avocado Toast (1 slice),Breakfast
+Hard-Boiled Egg (1 large),Snack
+Chicken Wrap (with tortilla),Lunch
+Grapes (1 cup),Snack
+Cottage Cheese (1/2 cup),Snack
+Burger (cheeseburger),Dinner
+French Fries (medium),Dinner
+Protein Bar,Snack
+Black Beans (1/2 cup),Lunch
+Salsa (1/4 cup),Lunch
+Chicken Noodle Soup (1 can),Lunch
+Peanut Butter (2 tbsp),Snack
+Celery Sticks (1 cup),Snack
+Cod (4oz baked),Dinner
+Green Beans (1 cup),Dinner
+Chocolate Chip Cookie (1 large),Snack
+"Tea (Green, 1 cup)",Breakfast
+Shrimp (3oz steamed),Dinner
+Pancakes (2 medium),Breakfast
+Maple Syrup (2 tbsp),Breakfast
+Sausage Link (1 cooked),Breakfast
+Smoothie (Fruit & Yogurt),Breakfast
+Tofu (4oz firm),Lunch
+Brown Rice (1 cup cooked),Lunch
+Bell Pepper (1 medium red),Lunch
+Hummus (2 tbsp),Snack
+Pita Bread (1 whole wheat),Snack
+Pork Chop (4oz grilled),Dinner
+Mashed Potatoes (1 cup),Dinner
+Corn (1 cup),Dinner
+Soda (1 can Coke),Snack
+Pretzels (1 oz),Snack
+Cheddar Cheese (1 oz),Snack
+Caesar Salad (with chicken),Lunch
+Orange Juice (1 cup),Breakfast
+Bacon (2 slices cooked),Breakfast
+Waffles (2 homemade),Breakfast
+Pear,Snack
+Chicken Breast (4oz roasted),Lunch
+Mixed Nuts (1/4 cup),Snack
+Tilapia (4oz baked),Dinner
+Asparagus (1 cup steamed),Dinner
+Sweet Potato (1 medium baked),Dinner
+Popcorn (3 cups air-popped),Snack
+Raisins (1/4 cup),Snack
+Macaroni & Cheese (1 cup),Lunch
+Tomato Soup (1 can),Lunch
+Grilled Cheese Sandwich,Lunch
+Beef Tacos (2 hard shell),Dinner
+Refried Beans (1/2 cup),Dinner
+Guacamole (1/4 cup),Dinner
+Watermelon (1 cup diced),Snack
+English Muffin (whole wheat),Breakfast
+Peanut Butter & Jelly Sandwich,Lunch
+Clam Chowder (1 cup),Lunch
+Iced Tea (Sweetened 16oz),Snack
+Lasagna (1 serving meat),Dinner
+Garlic Bread (1 slice),Dinner
+Chocolate Milk (1 cup),Snack
+White Bread (1 slice),Breakfast
+Jelly (1 tbsp grape),Breakfast
+Veggie Burger (1 patty),Lunch
+Bun (hamburger),Lunch
+Ketchup (1 tbsp),Lunch
+Muffin (Blueberry 1 large),Breakfast
+Coffee (with cream/sugar),Breakfast
+Potato Chips (1 oz),Snack
+Tzatziki Sauce (2 tbsp),Dinner
+Scallops (3oz seared),Dinner
+Risotto (Mushroom 1 cup),Dinner
+Caprese Salad,Lunch
+Balsamic Vinaigrette (2 tbsp),Lunch
+Cherries (1 cup),Snack
+Turkey Bacon (2 slices),Breakfast
+Grits (1 cup cooked),Breakfast
+Butter (1 tbsp),Breakfast
+Meatball Sub (6 inch),Lunch
+Kiwifruit (1 medium),Snack
+Beef Jerky (1 oz),Snack
+Figs (2 medium),Snack
+Lobster (3oz steamed),Dinner
+Melted Butter (for lobster),Dinner
+Corn on the Cob (1 large),Dinner
+Vegetable Soup (1 can),Lunch
+Saltine Crackers (5 crackers),Lunch
+Mango (1 cup slices),Snack
+Cheesecake (1 slice),Snack
+Pad Thai (Chicken 1.5 cups),Dinner
+Spring Roll (Veg 2 rolls),Dinner
+Coconut Water (1 cup),Snack
+Kimchi (1/2 cup),Side
+Sashimi (Salmon 3 pcs),Lunch
+Wasabi (1 tsp),Lunch
+Seaweed Salad (1/2 cup),Lunch
+French Onion Soup (1 cup),Lunch
+Croutons (1/4 cup),Lunch
+Shepherd's Pie (1 serving),Dinner
+Green Peas (1/2 cup),Dinner
+Apple Pie (1 slice),Snack
+Gin & Tonic (1 drink),Snack
+Red Wine (5 oz glass),Dinner
+Halibut (4oz baked),Dinner
+Quinoa Salad (1 cup),Lunch
+Lemonade (1 cup),Snack
+Pistachios (1 oz shelled),Snack
+Oat Milk (1 cup),Breakfast
+Biscuits and Gravy (1 serving),Breakfast
+Avocado (1/2 fruit),Breakfast
+Corn Flakes (1 cup),Breakfast
+T-Bone Steak (6oz),Dinner
+Creamed Spinach (1/2 cup),Dinner
+Pecans (1 oz),Snack
+Fruit Cocktail (canned 1 cup),Snack
+Ramen (Instant 1 pack),Lunch
+Mocha Latte (16oz),Snack
+Cucumber Slices (1 cup),Snack
+Feta Cheese (1 oz),Lunch
+Olives (Kalamata 5 large),Lunch
+Chicken Alfredo (1.5 cups),Dinner
+Breadstick (1 large),Dinner
+Cobb Salad,Lunch
+Blue Cheese Dressing (2 tbsp),Lunch
+Mandarin Orange (1 medium),Snack
+Cashews (1 oz roasted),Snack
+Eggo Waffle (2 waffles),Breakfast
+Diet Soda (1 can),Lunch
+Pulled Pork Sandwich,Lunch
+Macadamia Nuts (1 oz),Snack
+Crab Cakes (2 medium),Dinner
+Tartar Sauce (2 tbsp),Dinner
+Lemon Bar (1 square),Snack
+Almond Milk (Unsweetened 1 cup),Breakfast
+Rice Krispies (1.5 cups),Breakfast
+Sugar (1 tsp for cereal),Breakfast
+Tuna (Canned 3oz in water),Lunch
+Mayonnaise (1 tbsp),Lunch
+Pickle (1 spear dill),Lunch
+Lobster Bisque (1 cup),Lunch
+Reuben Sandwich,Lunch
+Sauerkraut (1/4 cup side),Lunch
+Mushroom (White 1 cup sliced),Dinner
+Soy Milk (Original 1 cup),Breakfast
+Chicken Tikka Masala (1.5 cups),Dinner
+Naan Bread (1 piece),Dinner
+Cucumber Salad (1/2 cup),Dinner
+Vodka Soda (1 drink),Snack
+Chocolate Croissant,Breakfast
+Sweet & Sour Chicken (1 cup),Dinner
+Egg Drop Soup (1 cup),Dinner
+String Cheese (1 stick),Snack
+Turkey Burger (1 patty),Lunch
+"Mustard (1 tbsp, yellow)",Lunch
+Potato Salad (1/2 cup),Lunch
+Cranberry Juice (1 cup),Breakfast
+"Spinach (1 cup, raw)",Lunch
+Chicken Piccata (1 serving),Dinner
+Angel Hair Pasta (1 cup),Dinner
+Olive Oil (1 tbsp),Dinner
+Garlic (1 clove),Dinner
+Salami (3 slices),Snack
+Provolone Cheese (1 slice),Snack
+Ginger Ale (1 can),Snack
+Shrimp Scampi (1 cup),Dinner
+Tiramisu (1 slice),Snack
+Cereal Bar (Fruit),Breakfast
+Veal Parmesan (1 serving),Dinner
+Spaghetti (side),Dinner
+Hot Chocolate (1 cup),Snack
+Coconut Shrimp (5 pcs),Dinner
+Sweet Chili Sauce (2 tbsp),Dinner
+White Wine (5 oz glass),Dinner
+Trail Mix (1/4 cup),Snack
+Onion Rings (6 rings),Snack
+Poached Egg (1 large),Breakfast
+Canadian Bacon (2 slices),Breakfast
+Eggs Benedict (1 serving),Breakfast
+Hollandaise Sauce (2 tbsp),Breakfast
+Spinach Artichoke Dip (1/4 cup),Snack
+Tortilla Chips (1 oz),Snack
+Chicken Kebab (2 skewers),Dinner
+Bell Peppers & Onions (sautéed),Dinner
+Hummus Wrap (large),Lunch
+Kombucha (1 cup),Snack
+Beef Stroganoff (1.5 cups),Dinner
+Egg Noodles (1 cup cooked),Dinner
+Cottage Cheese (1 cup low fat),Lunch
+Tomato (1 medium sliced),Lunch
+Black Pepper (1 tsp),Lunch
+Chocolate Pudding (1/2 cup),Snack
+Mackerel (3oz cooked),Dinner
+Collard Greens (1 cup cooked),Dinner
+Ham (3oz deli sliced),Lunch
+Swiss Cheese (1 slice),Lunch
+Rye Bread (1 slice),Lunch
+Potato Leek Soup (1 cup),Lunch
+Brie Cheese (1 oz),Snack
+Water Cracker (5 crackers),Snack
+Grapefruit (1/2 medium),Breakfast
+Veggie Straws (1 oz),Snack
+Fish Tacos (2 tacos),Dinner
+Cabbage Slaw (side),Dinner
+Lime (juice of 1),Dinner
+Beer (12 oz light),Snack
+Danish (Cheese 1 medium),Breakfast
+Kefir (Plain 1 cup),Breakfast
+Gnocchi (1 cup),Dinner
+Pesto Sauce (1/4 cup),Dinner
+Pine Nuts (1 tbsp),Dinner
+Chai Latte (12 oz),Snack
+Manicotti (2 shells cheese),Dinner
+Italian Sausage (1 link),Dinner
+Jicama (1 cup sticks),Snack
+Chili Powder (1 tsp),Snack
+Ants on a Log (4 pcs),Snack
+Split Pea Soup (1 cup),Lunch
+Ham & Cheese Croissant,Breakfast
+Espresso (double shot),Breakfast
+Ricotta Cheese (1/4 cup),Dinner
+Chicken & Rice Soup (1 can),Lunch
+Salt (1/4 tsp),Dinner
+Guava,Snack
+Club Sandwich,Lunch
+Pickle (1 whole dill),Snack
+Turkey Chili (1 cup),Dinner
+Sour Cream (2 tbsp),Dinner
+Shredded Cheese (Cheddar 1/4 cup),Dinner
+Matcha Latte (12 oz),Snack
+Chocolate Donut (1 medium),Breakfast
+Tuna Melt,Lunch
+Apple Cider (1 cup),Snack
+Beef Burrito (large),Dinner
+Pico de Gallo (1/4 cup),Dinner
+Corn Tortilla (1 medium),Dinner
+Mussels (3oz steamed),Dinner
+White Wine Sauce (1/4 cup),Dinner
+French Bread (2 slices),Dinner
+Blackberries (1 cup),Snack
+Cheese Danish,Breakfast
+Chicken Salad Sandwich,Lunch
+Soyrizo (2 oz),Breakfast
+Hash Browns (1 cup),Breakfast
+Ketchup (1 packet),Breakfast
+Philly Cheesesteak (6 inch),Lunch
+Cheese Whiz (2 tbsp),Lunch
+Onions (sautéed 1/4 cup),Lunch
+Raspberries (1 cup),Snack
+Cheesy Grits (1 cup),Breakfast
+Collard Greens (with ham hock),Dinner
+Fried Okra (1 cup),Dinner
+Sweet Tea (16 oz),Lunch
+Gyro (1 sandwich),Dinner
+Pita Bread (White 1 large),Dinner
+Baklava (1 piece),Snack
+Coconut (shredded 1/4 cup),Snack
+S'more (1 serving),Snack
+Graham Cracker (1 large rectangle),Snack
+Marshmallow (1 large),Snack
+Chocolate (Hershey's bar 1 segment),Snack
+Chicken Parm Sandwich,Lunch
+Mozzarella (1 slice),Lunch
+Bread Roll (hoagie),Lunch
+Artichoke (1 medium steamed),Dinner
+Mayonnaise (1 tbsp for dipping),Dinner
+Calamari (fried 3oz),Dinner
+Lemon Wedge (for calamari),Dinner
+Root Beer (1 can),Snack
+Chicken McNuggets (6 pcs),Lunch
+BBQ Sauce (2 tbsp),Lunch
+Honey (1 tbsp),Breakfast
+Tofu Scramble,Breakfast
+Turmeric (1 tsp),Breakfast
+Nutritional Yeast (1 tbsp),Breakfast
+Seitan (3oz),Dinner
+Vegetable Broth (1 cup),Dinner
+Mashed Cauliflower (1 cup),Dinner
+Peanut Sauce (2 tbsp),Dinner
+Tempeh (3oz),Lunch
+Sauerkraut (1/2 cup),Lunch
+Rye Crispbread (2 slices),Lunch
+Capers (1 tbsp),Dinner
+Chicken Liver (2 oz cooked),Dinner
+Onion (1/2 cup raw chopped),Dinner
+Bok Choy (1 cup steamed),Dinner
+Gummy Bears (10 pcs),Snack
+Whiskey (1.5 oz shot),Snack
+Dates (2 medium Medjool),Snack
+Tahini (1 tbsp),Snack
+Chickpeas (1/2 cup canned),Lunch
+Lettuce (Romaine 2 cups),Lunch
+Italian Dressing (2 tbsp),Lunch
+Turkey Sausage (1 patty),Breakfast
+Maple Syrup (1 tbsp),Breakfast
+"Margarita (1 drink, 4oz)",Snack
+Quesadilla (Cheese 1 medium),Lunch
+Sour Cream (1 tbsp),Lunch
+Salsa (2 tbsp),Lunch
+Red Cabbage (1 cup raw),Dinner
+Duck (3oz roasted),Dinner
+Orange Sauce (1/4 cup for duck),Dinner
+Wild Rice (1 cup cooked),Dinner
+Cupcake (Vanilla 1 medium),Snack
+Frosting (Vanilla 2 tbsp),Snack
+Hot Sauce (1 tsp Tabasco),Breakfast
+Bison Burger (1 patty),Lunch
+Pretzel Bun (1 medium),Lunch
+Spicy Mustard (1 tbsp),Lunch
+Pasta Salad (1 cup),Lunch
+Salami (3 slices),Lunch
+Pepperoncini (2 peppers),Lunch
+Coconut Milk (1/4 cup canned),Dinner
+Green Curry Paste (1 tbsp),Dinner
+Chicken Thigh (1 roasted),Dinner
+Jasmine Rice (1 cup cooked),Dinner
+Thai Iced Tea (1 glass),Snack
+Papaya (1 cup cubes),Snack
+Lime Juice (1 tbsp),Snack
+Macaroni Salad (1 cup),Lunch
+Celery (1 stalk),Lunch
+Blue Cheese (1 oz),Snack
+Dark Chocolate (1 oz 70%),Snack
+Acai Bowl (1 serving),Breakfast
+Granola (1/4 cup topping),Breakfast
+Coconut Flakes (1 tbsp topping),Breakfast
+Honey (1 tsp drizzle),Breakfast
+Shrimp Cocktail (4 large shrimp),Snack
+Cocktail Sauce (2 tbsp),Snack
+Pork Bun (1 steamed),Lunch
+Dim Sum (Siu Mai 3 pcs),Lunch
+Soy Sauce (1 tbsp for dipping),Lunch
+Oyster (1 medium raw),Dinner
+Mignonette Sauce (1 tbsp),Dinner
+Beef Pho (1 large bowl),Dinner
+Bean Sprouts (1/4 cup garnish),Dinner
+Thai Basil (garnish),Dinner
+Lime Wedge (garnish),Dinner
+Jalapeno (1 tbsp sliced),Dinner
+Hoisin Sauce (1 tbsp),Dinner
+Sriracha (1 tsp),Dinner
+Crepe (1 plain),Breakfast
+Nutella (1 tbsp),Breakfast
+Powdered Sugar (1 tsp),Breakfast
+Sake (3 oz),Dinner
+Edamame (in pod 1 cup),Snack
+Sea Salt (coarse 1/4 tsp),Snack
+Biryani (Chicken 1.5 cups),Dinner
+Raita (2 tbsp),Dinner
+Lassi (Mango 1 cup),Snack
+Samosa (1 piece vegetable),Snack
+Tamarind Chutney (1 tbsp),Snack
+Mint Chutney (1 tbsp),Snack
+Pani Puri (6 pcs),Snack
+Passion Fruit (1 fruit),Snack
+Kimchi Jjigae (1 bowl),Dinner
+Silken Tofu (3oz in soup),Dinner
+Pork Belly (1 oz in soup),Dinner
+Gochugaru (1 tsp),Dinner
+Gochujang (1 tbsp),Dinner
+Sesame Oil (1 tsp),Dinner
+Fish Sauce (1 tsp),Dinner
+"Sugar (1 tsp, in broth)",Dinner
+Green Onion (1 tbsp garnish),Dinner
+Kombucha (16 oz),Snack
+Beef Wellington (1 slice),Dinner
+Pate (Mushroom 2 tbsp),Dinner
+Puff Pastry (1 oz wrapper),Dinner
+Prosciutto (1 slice),Dinner
+Asparagus (6 spears roasted),Dinner
+Hollandaise Sauce (1 tbsp),Dinner
+Flan (1 slice),Snack
+Caramel Sauce (1 tbsp),Snack
+Congee (1 cup plain),Breakfast
+Pickled Radish (1/4 cup),Breakfast
+Pork Floss (1 tbsp),Breakfast
+Century Egg (1 egg),Breakfast
+Arugula (2 cups),Lunch
+Goat Cheese (1 oz),Lunch
+Beets (1/2 cup roasted),Lunch
+Walnuts (1 tbsp chopped),Lunch
+Balsamic Glaze (1 tbsp),Lunch
+Bobotie (1 serving),Dinner
+Yellow Rice (1 cup),Dinner
+Chutney (Mango 1 tbsp),Dinner
+Malva Pudding (1 slice),Snack
+Custard (1/4 cup),Snack
+Bubble Tea (16 oz milk tea),Snack
+Tapioca Pearls (1/4 cup boba),Snack
+Paella (1.5 cups seafood),Dinner
+Chorizo (1 oz in paella),Dinner
+Saffron (pinch),Dinner
+Aioli (Garlic 1 tbsp),Dinner
+Gazpacho (1 cup),Lunch
+Croutons (Garlic 1/4 cup),Lunch
+Olive Oil (1 tsp garnish),Lunch
+Churros (2 sticks),Snack
+Chocolate Sauce (1 tbsp dipping),Snack
+Cinnamon Sugar (1 tsp),Snack
+Horchata (1 cup),Snack
+Ceviche (1 cup fish),Lunch
+Red Onion (1/4 cup in ceviche),Lunch
+Cilantro (2 tbsp garnish),Lunch
+Corn Nuts (1 oz),Snack
+Lomo Saltado (1.5 cups),Dinner
+French Fries (as side),Dinner
+Soy Sauce (1 tbsp in stir-fry),Dinner
+Aji Amarillo Paste (1 tsp),Dinner
+Pisco Sour (1 drink),Snack
+Egg White (in drink),Snack
+Angostura Bitters (dash),Snack
+Alfajores (1 cookie),Snack
+Dulce de Leche (1 tbsp filling),Snack
+Coconut (shredded garnish),Snack
+Mate (1 cup),Breakfast
+Media Luna (1 pastry),Breakfast
+Chimichurri (1 tbsp),Dinner
+Skirt Steak (4oz grilled),Dinner
+Provoleta (1 oz grilled cheese),Dinner
+Oregano (1 tsp),Dinner
+Empanada (Beef 1 medium),Lunch
+Chicken Milanesa (1 serving),Dinner
+Mashed Potatoes (side),Dinner
+Choripan (1 sandwich),Lunch
+Baguette (slice),Lunch
+Chimichurri (1 tbsp),Lunch
+Pizza (Margherita 1 slice),Dinner
+Fresh Mozzarella (1 oz),Dinner
+Basil (2 tbsp fresh),Dinner
+Carbonara (1.5 cups),Dinner
+Guanciale (1 oz),Dinner
+Pecorino Cheese (1 tbsp),Dinner
+Black Pepper (1/4 tsp),Dinner
+Egg Yolk (1 large in sauce),Dinner
+Supplì (1 piece fried rice ball),Snack
+Aperol Spritz (1 drink),Snack
+Prosecco (3 oz),Snack
+Club Soda (2 oz),Snack
+Orange Slice (garnish),Snack
+Tagliatelle al Ragù (Bolognese),Dinner
+Ground Beef (2 oz in sauce),Dinner
+Pancetta (0.5 oz in sauce),Dinner
+Carrot (1/4 minced in sauce),Dinner
+Celery (1/4 stalk minced),Dinner
+Onion (1/8 minced in sauce),Dinner
+Crushed Tomatoes (1/2 cup sauce),Dinner
+Parmigiano-Reggiano (1 tbsp),Dinner
+Cannoli (1 medium),Snack
+Ricotta (filling 1 oz),Snack
+Pistachio (garnish),Snack
+Biscotti (1 cookie),Snack
+Espresso (for dipping),Snack
+Focaccia (1 square),Lunch
+Rosemary (1 tsp topping),Lunch
+Coarse Salt (garnish),Lunch
+Olive Oil (1 tbsp drizzle),Lunch
+Bruschetta (2 pcs),Snack
+Balsamic Glaze (1 tsp),Snack
+Ribollita (1.5 cups soup),Dinner
+Cannellini Beans (1/2 cup in soup),Dinner
+Kale (1 cup in soup),Dinner
+Stale Bread (1/2 cup in soup),Dinner
+Polenta (1 cup creamy),Dinner
+Gorgonzola Cheese (1 oz),Dinner
+Negroni (1 drink),Snack
+Gin (1 oz),Snack
+Campari (1 oz),Snack
+Sweet Vermouth (1 oz),Snack
+Orange Peel (garnish),Snack
+Osso Buco (1 serving),Dinner
+Gremolata (1 tbsp),Dinner
+Risotto alla Milanese (1 cup),Dinner
+Saffron (pinch in risotto),Dinner
+Panettone (1 slice),Snack
+Candied Fruit (1 tbsp),Snack
+Amaretti Cookie (2 cookies),Snack
+Limoncello (1.5 oz shot),Snack
+Panna Cotta (1 serving),Snack
+Berry Coulis (1 tbsp),Snack
+Saltimbocca (1 serving),Dinner
+Prosciutto (1 slice wrapper),Dinner
+Sage (2 leaves),Dinner
+Polenta (grilled 1 slice),Dinner
+Caponata (1/2 cup),Dinner
+Eggplant (1/2 cup in caponata),Dinner
+Pine Nuts (1/2 tbsp),Dinner
+Raisins (1 tbsp),Dinner
+Gelato (Pistachio 1/2 cup),Snack
+Waffle Cone (1 small),Snack
+Cacio e Pepe (1.5 cups),Dinner
+Pecorino Romano (1/4 cup),Dinner
+Black Pepper (1/2 tsp),Dinner
+Fiorentina Steak (3oz portion),Dinner
+Olive Oil (1 tbsp drizzle),Dinner
+Rosemary (garnish),Dinner
+White Beans (Tuscan style 1/2 cup),Dinner
+Garlic (1 clove in beans),Dinner
+Sage (in beans),Dinner
+Arancini (1 large ball),Snack
+Ragù (filling 1 tbsp),Snack
+Mozzarella (filling 0.5 oz),Snack
+Breadcrumbs (coating),Snack
+Campari & Soda (1 drink),Snack
+Olive (garnish),Snack
+Vitello Tonnato (1 serving),Lunch
+Tuna Sauce (2 tbsp),Lunch
+Capers (garnish),Lunch
+Lemon Slice (garnish),Lunch
+Gnocchi alla Sorrentina (1.5 cups),Dinner
+Tomato Sauce (1/2 cup),Dinner
+Mozzarella (1 oz melted),Dinner
+Basil (fresh garnish),Dinner
+Pesto (1/4 cup),Dinner
+Pine Nuts (1 tbsp in pesto),Dinner
+Garlic (1/2 clove in pesto),Dinner
+Trofie Pasta (1 cup cooked),Dinner
+Green Beans (1/2 cup w/ pasta),Dinner
+Potato (1/2 w/ pasta),Dinner
+Espresso Martini (1 drink),Snack
+Vodka (1.5 oz),Snack
+Coffee Liqueur (1 oz),Snack
+Espresso (1 oz in drink),Snack
+Simple Syrup (1/2 oz),Snack
+Coffee Beans (3 garnish),Snack
+Baba Ganoush (1/4 cup),Snack
+Pita Bread (1 white),Snack
+Falafel (3 pieces),Lunch
+Tahini Sauce (1 tbsp),Lunch
+Pickled Turnips (2 tbsp),Lunch
+Shawarma (Chicken 1 wrap),Lunch
+Garlic Sauce (1 tbsp),Lunch
+Hummus (1/4 cup),Lunch
+Tabouli (1/2 cup),Lunch
+Bulgur (1/4 cup in tabouli),Lunch
+Parsley (1/4 cup in tabouli),Lunch
+Mint (1 tbsp in tabouli),Lunch
+Lemon Juice (1 tbsp dressing),Lunch
+Olive Oil (1 tbsp dressing),Lunch
+Kibbeh (1 piece fried),Snack
+Pine Nuts (1/2 tbsp filling),Snack
+Ground Lamb (1 oz filling),Snack
+Bulgur (1 tbsp shell),Snack
+Lentil Soup (1 cup Middle Eastern),Lunch
+Cumin (1 tsp),Lunch
+Coriander (1 tsp),Lunch
+Lemon Juice (1 tsp in soup),Lunch
+Pita Crisps (1 oz),Lunch
+Manakeesh (Za'atar 1 small),Breakfast
+Za'atar (1 tbsp),Breakfast
+Olive Oil (1 tbsp on bread),Breakfast
+Labneh (2 tbsp),Breakfast
+Cucumber (1/4 cup side),Breakfast
+Tomato (1/4 cup side),Breakfast
+Olives (5 side),Breakfast
+Mint Tea (1 cup),Breakfast
+Stuffed Grape Leaves (3 pcs),Snack
+Rice (1/4 cup filling),Snack
+Turkish Coffee (1 small cup),Snack
+Cardamom (in coffee),Snack
+Shish Tawook (2 skewers),Dinner
+Garlic Sauce (Toum 1 tbsp),Dinner
+French Fries (side),Dinner
+Pickled Cucumber (1/4 cup),Dinner
+Fattoush Salad (1.5 cups),Lunch
+Fried Pita (1/2 pita in salad),Lunch
+Sumac (1/2 tsp dressing),Lunch
+Pomegranate Molasses (1 tsp),Lunch
